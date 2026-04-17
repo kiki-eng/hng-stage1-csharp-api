@@ -1,7 +1,0 @@
-/home/azureuser/stage1-csharp-api/publish/stage1-csharp-api
-/home/azureuser/stage1-csharp-api/publish/appsettings.Development.json
-/home/azureuser/stage1-csharp-api/publish/appsettings.json
-/home/azureuser/stage1-csharp-api/publish/stage1-csharp-api.dll
-/home/azureuser/stage1-csharp-api/publish/stage1-csharp-api.deps.json
-/home/azureuser/stage1-csharp-api/publish/stage1-csharp-api.runtimeconfig.json
-/home/azureuser/stage1-csharp-api/publish/stage1-csharp-api.pdb
