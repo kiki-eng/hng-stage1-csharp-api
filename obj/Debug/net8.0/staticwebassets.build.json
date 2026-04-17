@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "5lHXvt1C42Te3JWW8cgiXRWXBy2HKdU5xkrAnuCkk1U=",
+  "Source": "stage1-csharp-api",
+  "BasePath": "_content/stage1-csharp-api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

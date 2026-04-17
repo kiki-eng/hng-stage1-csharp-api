@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/stage1-csharp-api.props" />
+</Project>
